@@ -1,0 +1,2 @@
+- Local Server: Beelink MINIS 12 PRO Mini PC ([Link](https://www.amazon.ca/gp/product/B0879KKTCB/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&th=1)) - Mini PC running Procmox
+- SONOFF Zigbee 3.0 USB Dongle Plus ([Link](https://www.amazon.ca/gp/product/B09KXTCMSC/ref=ppx_yo_dt_b_asin_title_o01_s00?ie=UTF8&psc=1)) - Used to connect to Zigbee devices in the home and add them to the home assistant mesh network
